@@ -1,0 +1,62 @@
+# Dear Dino — Paleontology & Deep-Time Evolution Lab (UmiPedia)
+
+> Free, zero-login, 8-language interactive paleontology and evolutionary science lab at https://dino.umipedia.com — part of the UmiPedia Knowledge Constellation (https://www.umipedia.com). Designed for curious explorers, students (ages 8-14+), educators, and dinosaur enthusiasts worldwide.
+
+## Core Interactive Experiences
+
+- [Geological Strata Home](https://dino.umipedia.com/): Descend through Cenozoic, Cretaceous, Jurassic, and Triassic geological layers with stat radar charts and paleobiology notes.
+- [Evolution Mixer (TCG Card Lab)](https://dino.umipedia.com/evolution-mixer/): Combine 6 eras × 5 diets × 5 locomotions (150 combos) to synthesize prehistoric creatures, reveal real fossil counterparts, draw from 431 5-tier TCG rarity artworks (Common Blue to 0.5% Secret Monochrome Ernst Haeckel Copperplate Engravings), and export 1080×1440 collector PNG cards.
+- [Prehistoric TCG Specimen Gallery](https://dino.umipedia.com/gallery/): Browse all 6 geological era collections and 36 S/A flagship specimen cards with direct launch into Evolution Mixer.
+- [Ecosystem Sandbox](https://dino.umipedia.com/ecosystem-sandbox/): Interactive coin-flip and Rock-Paper-Scissors prehistoric encounter simulator featuring T-Rex, Triceratops, Spinosaurus, Ankylosaurus, and Velociraptor.
+- [Dino-Chat](https://dino.umipedia.com/dino-chat/): Chat across 8 languages with 10 distinct prehistoric personalities grounded in real paleobiology.
+- [Survival Challenge](https://dino.umipedia.com/survival-challenge/): Tune Speed, Stealth, and Intelligence against 5 apex predators across 12 fantastical environments and hunt hidden 100% golden survival ratios.
+- [DinoVerse Alternate Timeline Archives](https://dino.umipedia.com/alternate-timeline/): 16 speculative historical eras and 18 illustrated lore cards imagining Earth if the K-Pg asteroid missed.
+- [K-Pg Asteroid Extinction Cornerstone](https://dino.umipedia.com/kpg-extinction/): Compare Before and After the 66 Mya Chicxulub impact winter and discover how feathered theropods evolved into 10,000+ modern bird species.
+- [24-Question Paleontology Trivia & FAQ](https://dino.umipedia.com/trivia/): 24 verified deep-time paleobiology Q&As across all 8 languages.
+
+## Supported Languages (8 BCP-47 Editions)
+
+- English (default): https://dino.umipedia.com/
+- Simplified Chinese (简体中文): https://dino.umipedia.com/zh-cn/
+- Traditional Chinese (繁體中文): https://dino.umipedia.com/zh-tw/
+- Spanish (Español): https://dino.umipedia.com/es/
+- German (Deutsch): https://dino.umipedia.com/de/
+- French (Français): https://dino.umipedia.com/fr/
+- Portuguese (Português): https://dino.umipedia.com/pt/
+- Japanese (日本語): https://dino.umipedia.com/ja/
+
+## Featured Dinosaur Profiles
+
+- [Tyrannosaurus Rex](https://dino.umipedia.com/dinosaurs/t-rex/): Late Cretaceous · 12.5m · 8 tons · Carnivore
+- [Triceratops](https://dino.umipedia.com/dinosaurs/triceratops/): Late Cretaceous · 9m · 9 tons · Herbivore
+- [Velociraptor](https://dino.umipedia.com/dinosaurs/velociraptor/): Late Cretaceous · 2m · 15 kg · Carnivore
+- [Ankylosaurus](https://dino.umipedia.com/dinosaurs/ankylosaurus/): Late Cretaceous · 8m · 6 tons · Herbivore
+- [Spinosaurus](https://dino.umipedia.com/dinosaurs/spinosaurus/): Late Cretaceous · 15m · 7 tons · Piscivore/Carnivore
+- [Brachiosaurus](https://dino.umipedia.com/dinosaurs/brachiosaurus/): Late Jurassic · 22m · 40 tons · Herbivore
+- [Stegosaurus](https://dino.umipedia.com/dinosaurs/stegosaurus/): Late Jurassic · 9m · 5 tons · Herbivore
+- [Oviraptor](https://dino.umipedia.com/dinosaurs/oviraptor/): Late Cretaceous · 1.5m · 35 kg · Omnivore
+- [Archaeopteryx](https://dino.umipedia.com/dinosaurs/archaeopteryx/): Late Jurassic · 0.5m · 1 kg · Carnivore
+- [Pteranodon](https://dino.umipedia.com/dinosaurs/pteranodon/): Late Cretaceous · 6m wingspan · 25 kg · Piscivore
+
+## S-Flagship 5-Tier TCG Specimen Cards
+
+- [Cambrian Aquatic Carnivore · Apex Radiodont Line](https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/): Anomalocaris & Aegirocassis (Cambrian Radiodonts) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cambrian Aerial Carnivore · Wave-Skimming Pioneer](https://dino.umipedia.com/gallery/cambrian-carnivore-avian/): Speculative Flying-Fish-Like Gliding Radiodont (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Permian Terrestrial Carnivore · Synapsid Apex Sovereign](https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/): Dimetrodon & Inostrancevia (Permian Apex Synapsids) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Triassic Terrestrial Carnivore · Upright Bipedal Dawn](https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/): Coelophysis & Postosuchus (Triassic Archosaurs) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Terrestrial Carnivore · Morrison Apex Lion](https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/): Allosaurus & Ceratosaurus (Jurassic Apex Theropods) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Aquatic Carnivore · Four-Flipper Sea Monarch](https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/): Liopleurodon & Pliosaurus (Jurassic Pelagic Apex) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Aerial Carnivore · Feathered Flight Revolution](https://dino.umipedia.com/gallery/jurassic-carnivore-avian/): Archaeopteryx & Yi qi (Jurassic Feathered Paravians) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Terrestrial Herbivore · Titan & Thagomizer](https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/): Stegosaurus & Brachiosaurus (Jurassic Mega-Herbivores) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Terrestrial Carnivore · Bone-Crushing Sovereign](https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/): Tyrannosaurus rex & Deinonychus (Cretaceous Apex Theropods) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Aerial Carnivore · Giraffe-Tall Sky Titan](https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/): Quetzalcoatlus & Microraptor (Cretaceous Sky Sovereigns) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Aquatic Piscivore · Paddle-Tailed River Titan](https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/): Spinosaurus aegyptiacus & Halszkaraptor (Cretaceous River Giants) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cenozoic Terrestrial Carnivore · Saber-Tooth & Terror Bird](https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/): Smilodon & Kelenken Terror Bird (Cenozoic Apex Predators) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+
+## Sitemaps & Contact
+
+- Sitemap Index: https://dino.umipedia.com/sitemap.xml
+- Pages Sitemap (272 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
+- Image Sitemap (431 specimen artworks): https://dino.umipedia.com/sitemap-images.xml
+- Parent Hub: https://www.umipedia.com/
+- Contact: hello@umipedia.com

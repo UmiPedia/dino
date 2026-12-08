@@ -1,0 +1,14 @@
+# Canonicalize uppercase BCP-47 locale paths to lowercase directories
+/zh-CN /zh-cn/ 301
+/zh-CN/* /zh-cn/:splat 301
+/zh-TW /zh-tw/ 301
+/zh-TW/* /zh-tw/:splat 301
+/zh_CN /zh-cn/ 301
+/zh_CN/* /zh-cn/:splat 301
+/zh_TW /zh-tw/ 301
+/zh_TW/* /zh-tw/:splat 301
+
+# Canonicalize /en/* to root English paths (x-default)
+/en / 301
+/en/ / 301
+/en/* /:splat 301
