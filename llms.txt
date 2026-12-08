@@ -5,8 +5,8 @@
 ## Core Interactive Experiences
 
 - [Geological Strata Home](https://dino.umipedia.com/): Descend through Cenozoic, Cretaceous, Jurassic, and Triassic geological layers with stat radar charts and paleobiology notes.
-- [Evolution Mixer (TCG Card Lab)](https://dino.umipedia.com/evolution-mixer/): Combine 6 eras × 5 diets × 5 locomotions (150 combos) to synthesize prehistoric creatures, reveal real fossil counterparts, draw from 431 5-tier TCG rarity artworks (Common Blue to 0.5% Secret Monochrome Ernst Haeckel Copperplate Engravings), and export 1080×1440 collector PNG cards.
-- [Prehistoric TCG Specimen Gallery](https://dino.umipedia.com/gallery/): Browse all 6 geological era collections and 36 S/A flagship specimen cards with direct launch into Evolution Mixer.
+- [Evolution Mixer (Mystery Blind-Box Lab)](https://dino.umipedia.com/evolution-mixer/): Combine 6 eras × 5 diets × 5 locomotions (150 lineages) to synthesize prehistoric creatures, reveal real fossil counterparts, unseal 5-tier mystery specimens (Common Blue up to 0.5% Secret Monochrome Ernst Haeckel Copperplate Engravings), and export 1080×1440 collector PNG cards.
+- [Mystery Fossil Codex](https://dino.umipedia.com/codex/): Browse all 6 geological era collections, 150 public base field studies, and track your personal X/431 unlock progress across sealed high-tier variants.
 - [Ecosystem Sandbox](https://dino.umipedia.com/ecosystem-sandbox/): Interactive coin-flip and Rock-Paper-Scissors prehistoric encounter simulator featuring T-Rex, Triceratops, Spinosaurus, Ankylosaurus, and Velociraptor.
 - [Dino-Chat](https://dino.umipedia.com/dino-chat/): Chat across 8 languages with 10 distinct prehistoric personalities grounded in real paleobiology.
 - [Survival Challenge](https://dino.umipedia.com/survival-challenge/): Tune Speed, Stealth, and Intelligence against 5 apex predators across 12 fantastical environments and hunt hidden 100% golden survival ratios.
@@ -40,18 +40,18 @@
 
 ## S-Flagship 5-Tier TCG Specimen Cards
 
-- [Cambrian Aquatic Carnivore · Apex Radiodont Line](https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/): Anomalocaris & Aegirocassis (Cambrian Radiodonts) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cambrian Aerial Carnivore · Wave-Skimming Pioneer](https://dino.umipedia.com/gallery/cambrian-carnivore-avian/): Speculative Flying-Fish-Like Gliding Radiodont (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Permian Terrestrial Carnivore · Synapsid Apex Sovereign](https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/): Dimetrodon & Inostrancevia (Permian Apex Synapsids) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Triassic Terrestrial Carnivore · Upright Bipedal Dawn](https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/): Coelophysis & Postosuchus (Triassic Archosaurs) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Terrestrial Carnivore · Morrison Apex Lion](https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/): Allosaurus & Ceratosaurus (Jurassic Apex Theropods) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Aquatic Carnivore · Four-Flipper Sea Monarch](https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/): Liopleurodon & Pliosaurus (Jurassic Pelagic Apex) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Aerial Carnivore · Feathered Flight Revolution](https://dino.umipedia.com/gallery/jurassic-carnivore-avian/): Archaeopteryx & Yi qi (Jurassic Feathered Paravians) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Terrestrial Herbivore · Titan & Thagomizer](https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/): Stegosaurus & Brachiosaurus (Jurassic Mega-Herbivores) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Terrestrial Carnivore · Bone-Crushing Sovereign](https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/): Tyrannosaurus rex & Deinonychus (Cretaceous Apex Theropods) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Aerial Carnivore · Giraffe-Tall Sky Titan](https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/): Quetzalcoatlus & Microraptor (Cretaceous Sky Sovereigns) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Aquatic Piscivore · Paddle-Tailed River Titan](https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/): Spinosaurus aegyptiacus & Halszkaraptor (Cretaceous River Giants) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cenozoic Terrestrial Carnivore · Saber-Tooth & Terror Bird](https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/): Smilodon & Kelenken Terror Bird (Cenozoic Apex Predators) (5 TCG rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cambrian Aquatic Carnivore · Apex Radiodont Line](https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/): Anomalocaris & Aegirocassis (Cambrian Radiodonts) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cambrian Aerial Carnivore · Wave-Skimming Pioneer](https://dino.umipedia.com/codex/cambrian-carnivore-avian/): Speculative Flying-Fish-Like Gliding Radiodont (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Permian Terrestrial Carnivore · Synapsid Apex Sovereign](https://dino.umipedia.com/codex/permian-carnivore-terrestrial/): Dimetrodon & Inostrancevia (Permian Apex Synapsids) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Triassic Terrestrial Carnivore · Upright Bipedal Dawn](https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/): Coelophysis & Postosuchus (Triassic Archosaurs) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Terrestrial Carnivore · Morrison Apex Lion](https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/): Allosaurus & Ceratosaurus (Jurassic Apex Theropods) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Aquatic Carnivore · Four-Flipper Sea Monarch](https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/): Liopleurodon & Pliosaurus (Jurassic Pelagic Apex) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Aerial Carnivore · Feathered Flight Revolution](https://dino.umipedia.com/codex/jurassic-carnivore-avian/): Archaeopteryx & Yi qi (Jurassic Feathered Paravians) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Jurassic Terrestrial Herbivore · Titan & Thagomizer](https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/): Stegosaurus & Brachiosaurus (Jurassic Mega-Herbivores) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Terrestrial Carnivore · Bone-Crushing Sovereign](https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/): Tyrannosaurus rex & Deinonychus (Cretaceous Apex Theropods) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Aerial Carnivore · Giraffe-Tall Sky Titan](https://dino.umipedia.com/codex/cretaceous-carnivore-avian/): Quetzalcoatlus & Microraptor (Cretaceous Sky Sovereigns) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cretaceous Aquatic Piscivore · Paddle-Tailed River Titan](https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/): Spinosaurus aegyptiacus & Halszkaraptor (Cretaceous River Giants) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cenozoic Terrestrial Carnivore · Saber-Tooth & Terror Bird](https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/): Smilodon & Kelenken Terror Bird (Cenozoic Apex Predators) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
 
 ## Sitemaps & Contact
 

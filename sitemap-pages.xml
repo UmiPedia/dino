@@ -122,19 +122,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/</loc>
+    <loc>https://dino.umipedia.com/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/t-rex/</loc>
@@ -287,94 +287,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/</loc>
@@ -497,19 +497,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/t-rex/</loc>
@@ -662,94 +662,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/</loc>
@@ -872,19 +872,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/t-rex/</loc>
@@ -1037,94 +1037,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/zh-tw/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/</loc>
@@ -1247,19 +1247,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/</loc>
+    <loc>https://dino.umipedia.com/es/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/t-rex/</loc>
@@ -1412,94 +1412,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/es/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/es/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/</loc>
@@ -1622,19 +1622,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/</loc>
+    <loc>https://dino.umipedia.com/de/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/t-rex/</loc>
@@ -1787,94 +1787,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/de/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/de/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/</loc>
@@ -1997,19 +1997,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/t-rex/</loc>
@@ -2162,94 +2162,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/fr/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/fr/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/</loc>
@@ -2372,19 +2372,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/t-rex/</loc>
@@ -2537,94 +2537,94 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/pt/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/pt/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/</loc>
@@ -2747,19 +2747,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/trivia/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/t-rex/</loc>
@@ -2912,741 +2912,741 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/cambrian/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/cambrian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cambrian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cambrian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cambrian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/permian/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/permian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/permian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/permian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/permian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/triassic/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/triassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/triassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/triassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/triassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/jurassic/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/jurassic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/jurassic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/jurassic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/jurassic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/cretaceous/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/cretaceous/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cretaceous/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cretaceous/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cretaceous/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/ja/gallery/era/cenozoic/</loc>
+    <loc>https://dino.umipedia.com/ja/codex/era/cenozoic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/gallery/era/cenozoic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://dino.umipedia.com/zh-tw/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://dino.umipedia.com/es/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://dino.umipedia.com/de/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dino.umipedia.com/fr/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://dino.umipedia.com/pt/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://dino.umipedia.com/ja/codex/era/cenozoic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cambrian-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/cambrian-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cambrian-omnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cambrian-omnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cambrian-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cambrian-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/permian-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/permian-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/permian-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/permian-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/permian-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/permian-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/permian-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/codex/permian-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/permian-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/permian-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/permian-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/permian-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/triassic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/triassic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/triassic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/triassic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/triassic-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/codex/triassic-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/triassic-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/triassic-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/triassic-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/triassic-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-herbivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/jurassic-piscivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/jurassic-piscivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-herbivore-fossorial/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-fossorial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-omnivore-arboreal/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-piscivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-piscivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cretaceous-scavenger-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cretaceous-scavenger-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cenozoic-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-aquatic/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cenozoic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-avian/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cenozoic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-terrestrial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/gallery/cenozoic-herbivore-fossorial/</loc>
+    <loc>https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-fossorial/</loc>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/gallery/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/gallery/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
   </url>
 </urlset>

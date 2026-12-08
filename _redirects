@@ -12,3 +12,22 @@
 /en / 301
 /en/ / 301
 /en/* /:splat 301
+
+# Legacy /gallery/* -> Mystery Fossil Codex /codex/*
+/gallery /codex/ 301
+/gallery/ /codex/ 301
+/gallery/* /codex/:splat 301
+/zh-cn/gallery /zh-cn/codex/ 301
+/zh-cn/gallery/* /zh-cn/codex/:splat 301
+/zh-tw/gallery /zh-tw/codex/ 301
+/zh-tw/gallery/* /zh-tw/codex/:splat 301
+/es/gallery /es/codex/ 301
+/es/gallery/* /es/codex/:splat 301
+/de/gallery /de/codex/ 301
+/de/gallery/* /de/codex/:splat 301
+/fr/gallery /fr/codex/ 301
+/fr/gallery/* /fr/codex/:splat 301
+/pt/gallery /pt/codex/ 301
+/pt/gallery/* /pt/codex/:splat 301
+/ja/gallery /ja/codex/ 301
+/ja/gallery/* /ja/codex/:splat 301
