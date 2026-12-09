@@ -76,4 +76,6 @@
 - Pages Sitemap (306 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
 - Image Sitemap (150 public base field studies across multilingual Codex pages): https://dino.umipedia.com/sitemap-images.xml
 - Parent Hub: https://www.umipedia.com/
+- Worlds Directory: https://www.umipedia.com/worlds/
+- About UmiPedia: https://www.umipedia.com/about/
 - Contact: hello@umipedia.com
