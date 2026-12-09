@@ -5,13 +5,15 @@
 ## Core Interactive Experiences
 
 - [Geological Strata Home](https://dino.umipedia.com/): Descend through Cenozoic, Cretaceous, Jurassic, and Triassic geological layers with stat radar charts and paleobiology notes.
+- [Dinosaur Encyclopedia Hub](https://dino.umipedia.com/dinosaurs/): Browse all 10 prehistoric species profiles with adult-human 1.75m size scale diagrams, taxonomy, geologic formations, and myth-vs-fossil fact checks.
+- [Dinosaur VS Matchups (12 Classic Battles)](https://dino.umipedia.com/versus/): Science-grounded comparisons like T-Rex vs Spinosaurus and T-Rex vs Triceratops paired with a live interactive battle simulator.
 - [Evolution Mixer (Mystery Blind-Box Lab)](https://dino.umipedia.com/evolution-mixer/): Combine 6 eras × 5 diets × 5 locomotions (150 lineages) to synthesize prehistoric creatures, reveal real fossil counterparts, unseal 5-tier mystery specimens (Common Blue up to 0.5% Secret Monochrome Ernst Haeckel Copperplate Engravings), and export 1080×1440 collector PNG cards.
 - [Mystery Fossil Codex](https://dino.umipedia.com/codex/): Browse all 6 geological era collections, 150 public base field studies, and track your personal X/431 unlock progress across sealed high-tier variants.
 - [Ecosystem Sandbox](https://dino.umipedia.com/ecosystem-sandbox/): Interactive coin-flip and Rock-Paper-Scissors prehistoric encounter simulator featuring T-Rex, Triceratops, Spinosaurus, Ankylosaurus, and Velociraptor.
 - [Dino-Chat](https://dino.umipedia.com/dino-chat/): Chat across 8 languages with 10 distinct prehistoric personalities grounded in real paleobiology.
 - [Survival Challenge](https://dino.umipedia.com/survival-challenge/): Tune Speed, Stealth, and Intelligence against 5 apex predators across 12 fantastical environments and hunt hidden 100% golden survival ratios.
 - [DinoVerse Alternate Timeline Archives](https://dino.umipedia.com/alternate-timeline/): 16 speculative historical eras and 18 illustrated lore cards imagining Earth if the K-Pg asteroid missed.
-- [K-Pg Asteroid Extinction Cornerstone](https://dino.umipedia.com/kpg-extinction/): Compare Before and After the 66 Mya Chicxulub impact winter and discover how feathered theropods evolved into 10,000+ modern bird species.
+- [K-Pg Asteroid Extinction Cornerstone](https://dino.umipedia.com/kpg-extinction/): Compare Before and After the 66 Mya Chicxulub impact winter and discover how feathered theropods evolved into 10,000+ modern bird species (includes classroom iframe embed snippet).
 - [24-Question Paleontology Trivia & FAQ](https://dino.umipedia.com/trivia/): 24 verified deep-time paleobiology Q&As across all 8 languages.
 
 ## Supported Languages (8 BCP-47 Editions)
@@ -27,16 +29,31 @@
 
 ## Featured Dinosaur Profiles
 
-- [Tyrannosaurus Rex](https://dino.umipedia.com/dinosaurs/t-rex/): Late Cretaceous · 12.5m · 8 tons · Carnivore
-- [Triceratops](https://dino.umipedia.com/dinosaurs/triceratops/): Late Cretaceous · 9m · 9 tons · Herbivore
-- [Velociraptor](https://dino.umipedia.com/dinosaurs/velociraptor/): Late Cretaceous · 2m · 15 kg · Carnivore
-- [Ankylosaurus](https://dino.umipedia.com/dinosaurs/ankylosaurus/): Late Cretaceous · 8m · 6 tons · Herbivore
-- [Spinosaurus](https://dino.umipedia.com/dinosaurs/spinosaurus/): Late Cretaceous · 15m · 7 tons · Piscivore/Carnivore
-- [Brachiosaurus](https://dino.umipedia.com/dinosaurs/brachiosaurus/): Late Jurassic · 22m · 40 tons · Herbivore
-- [Stegosaurus](https://dino.umipedia.com/dinosaurs/stegosaurus/): Late Jurassic · 9m · 5 tons · Herbivore
-- [Oviraptor](https://dino.umipedia.com/dinosaurs/oviraptor/): Late Cretaceous · 1.5m · 35 kg · Omnivore
-- [Archaeopteryx](https://dino.umipedia.com/dinosaurs/archaeopteryx/): Late Jurassic · 0.5m · 1 kg · Carnivore
-- [Pteranodon](https://dino.umipedia.com/dinosaurs/pteranodon/): Late Cretaceous · 6m wingspan · 25 kg · Piscivore
+- [Tyrannosaurus Rex](https://dino.umipedia.com/dinosaurs/t-rex/): Late Cretaceous (68–66 Mya) · 12.5m · 8 tons · Carnivore
+- [Triceratops](https://dino.umipedia.com/dinosaurs/triceratops/): Late Cretaceous (68–66 Mya) · 9m · 9 tons · Herbivore
+- [Velociraptor](https://dino.umipedia.com/dinosaurs/velociraptor/): Late Cretaceous (75–71 Mya) · 2m · 15 kg · Carnivore
+- [Ankylosaurus](https://dino.umipedia.com/dinosaurs/ankylosaurus/): Late Cretaceous (68–66 Mya) · 8m · 6 tons · Herbivore
+- [Spinosaurus](https://dino.umipedia.com/dinosaurs/spinosaurus/): Late Cretaceous (99–93.5 Mya) · 15m · 7 tons · Piscivore/Carnivore
+- [Brachiosaurus](https://dino.umipedia.com/dinosaurs/brachiosaurus/): Late Jurassic (154–150 Mya) · 22m · 40 tons · Herbivore
+- [Stegosaurus](https://dino.umipedia.com/dinosaurs/stegosaurus/): Late Jurassic (155–145 Mya) · 9m · 5 tons · Herbivore
+- [Oviraptor](https://dino.umipedia.com/dinosaurs/oviraptor/): Late Cretaceous (75–71 Mya) · 1.5m · 35 kg · Omnivore
+- [Archaeopteryx](https://dino.umipedia.com/dinosaurs/archaeopteryx/): Late Jurassic (150–148 Mya) · 0.5m · 1 kg · Carnivore
+- [Pteranodon](https://dino.umipedia.com/dinosaurs/pteranodon/): Late Cretaceous (86–84.5 Mya) · 6m wingspan · 25 kg · Piscivore
+
+## Curated Dinosaur VS Battles
+
+- [T-Rex vs Spinosaurus: Who Would Win in Real Paleontology?](https://dino.umipedia.com/versus/t-rex-vs-spinosaurus/): Land: T-Rex dominates · Deep River: Spinosaurus holds home turf
+- [T-Rex vs Triceratops: The Ultimate Real Cretaceous Duel](https://dino.umipedia.com/versus/t-rex-vs-triceratops/): True 50/50 toss-up: Ambush favors T-Rex · Head-on favors Triceratops
+- [T-Rex vs Ankylosaurus: Bone-Crushing Bite vs. Living Tank](https://dino.umipedia.com/versus/t-rex-vs-ankylosaurus/): High-risk stalemate: One tail strike could end T-Rex’s hunting career
+- [T-Rex vs Velociraptor: What Real Fossils Reveal About the Size Gap](https://dino.umipedia.com/versus/t-rex-vs-velociraptor/): Total mismatch: T-Rex outweighed Velociraptor by more than 500×
+- [T-Rex vs Stegosaurus: Bite Force vs. Jurassic Tail Spikes](https://dino.umipedia.com/versus/t-rex-vs-stegosaurus/): T-Rex favored overall, unless Stegosaurus lands a clean tail-spike blow
+- [T-Rex vs Brachiosaurus: Could T-Rex Take Down a 40-Ton Sauropod?](https://dino.umipedia.com/versus/t-rex-vs-brachiosaurus/): Healthy adult Brachiosaurus wins by sheer 5× mass dominance
+- [Spinosaurus vs Triceratops: River Giant vs. Armored Fortress](https://dino.umipedia.com/versus/spinosaurus-vs-triceratops/): Triceratops favored on land: Heavier, sturdier, and armed for frontal defense
+- [Spinosaurus vs Ankylosaurus: Can a Piscivore Crack Living Armor?](https://dino.umipedia.com/versus/spinosaurus-vs-ankylosaurus/): Ankylosaurus holds the defensive edge on land
+- [Triceratops vs Ankylosaurus: Horns vs. Tail Club Showdown](https://dino.umipedia.com/versus/triceratops-vs-ankylosaurus/): Front-heavy power (Triceratops) vs. 360° fortress (Ankylosaurus)
+- [Velociraptor vs Oviraptor: Feathered Gobi Desert Neighbors](https://dino.umipedia.com/versus/velociraptor-vs-oviraptor/): Closer than movies suggest: Oviraptor was actually twice as heavy!
+- [Stegosaurus vs Ankylosaurus: Tail Spikes vs. Tail Club](https://dino.umipedia.com/versus/stegosaurus-vs-ankylosaurus/): Ankylosaurus favored: Superior full-body armor resists tail spikes
+- [Archaeopteryx vs Pteranodon: Early Feathered Bird vs. Giant Pterosaur](https://dino.umipedia.com/versus/archaeopteryx-vs-pteranodon/): Individual duel: Pteranodon dominates · Evolution: Feathered birds won history
 
 ## S-Flagship 5-Tier TCG Specimen Cards
 
@@ -56,7 +73,7 @@
 ## Sitemaps & Contact
 
 - Sitemap Index: https://dino.umipedia.com/sitemap.xml
-- Pages Sitemap (272 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
-- Image Sitemap (431 specimen artworks): https://dino.umipedia.com/sitemap-images.xml
+- Pages Sitemap (306 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
+- Image Sitemap (150 public base field studies across multilingual Codex pages): https://dino.umipedia.com/sitemap-images.xml
 - Parent Hub: https://www.umipedia.com/
 - Contact: hello@umipedia.com

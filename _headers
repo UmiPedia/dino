@@ -69,3 +69,17 @@
 
 /ja/*
   Content-Language: ja
+
+/embed/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+
+/zh-cn/embed/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors *
+  X-Robots-Tag: noindex, follow
+  Content-Language: zh-CN
+
+/404.html
+  X-Robots-Tag: noindex, follow
