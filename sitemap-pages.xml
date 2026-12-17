@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dino.umipedia.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -78,7 +78,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -108,7 +108,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -153,7 +153,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -183,7 +183,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -198,7 +198,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -228,7 +228,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -243,7 +243,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -273,7 +273,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -288,7 +288,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -303,7 +303,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -318,7 +318,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -333,7 +333,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -348,7 +348,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -363,7 +363,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -378,7 +378,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -393,7 +393,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -408,7 +408,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -423,7 +423,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -438,7 +438,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -453,7 +453,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -468,7 +468,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -483,7 +483,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -498,7 +498,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -513,7 +513,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -528,7 +528,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -543,7 +543,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -558,7 +558,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -573,7 +573,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -588,7 +588,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -603,7 +603,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -618,7 +618,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -633,7 +633,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -648,7 +648,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -663,7 +663,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -678,7 +678,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -693,7 +693,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -708,7 +708,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -723,7 +723,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -738,7 +738,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -753,7 +753,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -768,7 +768,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -783,7 +783,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -798,7 +798,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -813,7 +813,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -828,7 +828,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -843,7 +843,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -858,7 +858,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -873,7 +873,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -888,7 +888,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -903,7 +903,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -918,7 +918,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -933,7 +933,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -948,7 +948,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -963,7 +963,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -978,7 +978,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -993,7 +993,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -1008,7 +1008,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -1023,7 +1023,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -1038,7 +1038,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -1053,7 +1053,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -1068,7 +1068,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -1098,7 +1098,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -1113,7 +1113,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -1128,7 +1128,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -1143,7 +1143,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -1158,7 +1158,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-tw/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -1173,7 +1173,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -1188,7 +1188,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -1203,7 +1203,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -1218,7 +1218,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -1233,7 +1233,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -1248,7 +1248,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -1263,7 +1263,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -1278,7 +1278,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -1293,7 +1293,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -1308,7 +1308,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -1323,7 +1323,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -1338,7 +1338,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -1353,7 +1353,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -1368,7 +1368,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -1383,7 +1383,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -1398,7 +1398,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -1413,7 +1413,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -1428,7 +1428,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -1443,7 +1443,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -1458,7 +1458,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -1473,7 +1473,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -1488,7 +1488,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -1503,7 +1503,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -1518,7 +1518,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -1533,7 +1533,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -1548,7 +1548,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/es/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -1563,7 +1563,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -1578,7 +1578,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -1593,7 +1593,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -1608,7 +1608,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -1623,7 +1623,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -1638,7 +1638,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -1653,7 +1653,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -1668,7 +1668,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -1683,7 +1683,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -1698,7 +1698,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -1713,7 +1713,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -1728,7 +1728,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -1743,7 +1743,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -1758,7 +1758,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -1773,7 +1773,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -1788,7 +1788,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -1803,7 +1803,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -1818,7 +1818,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -1833,7 +1833,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -1848,7 +1848,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -1863,7 +1863,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -1878,7 +1878,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -1893,7 +1893,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -1908,7 +1908,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -1923,7 +1923,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -1938,7 +1938,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/de/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -1953,7 +1953,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -1968,7 +1968,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -1983,7 +1983,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -1998,7 +1998,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -2013,7 +2013,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -2028,7 +2028,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -2043,7 +2043,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -2058,7 +2058,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -2073,7 +2073,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -2088,7 +2088,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -2103,7 +2103,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -2118,7 +2118,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -2133,7 +2133,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -2148,7 +2148,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -2163,7 +2163,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -2178,7 +2178,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -2193,7 +2193,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -2208,7 +2208,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -2223,7 +2223,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -2238,7 +2238,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -2253,7 +2253,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -2268,7 +2268,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -2283,7 +2283,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -2298,7 +2298,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -2313,7 +2313,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -2328,7 +2328,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/fr/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -2343,7 +2343,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -2358,7 +2358,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -2373,7 +2373,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -2388,7 +2388,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -2403,7 +2403,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -2418,7 +2418,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -2433,7 +2433,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -2448,7 +2448,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -2463,7 +2463,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -2478,7 +2478,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -2493,7 +2493,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -2508,7 +2508,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -2523,7 +2523,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -2538,7 +2538,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -2553,7 +2553,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -2568,7 +2568,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -2583,7 +2583,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -2598,7 +2598,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -2613,7 +2613,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -2628,7 +2628,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -2643,7 +2643,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -2658,7 +2658,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -2673,7 +2673,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -2688,7 +2688,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -2703,7 +2703,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -2718,7 +2718,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/pt/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -2733,7 +2733,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/" />
@@ -2748,7 +2748,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/evolution-mixer/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/evolution-mixer/" />
@@ -2763,7 +2763,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/ecosystem-sandbox/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/ecosystem-sandbox/" />
@@ -2778,7 +2778,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dino-chat/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dino-chat/" />
@@ -2793,7 +2793,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/survival-challenge/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/survival-challenge/" />
@@ -2808,7 +2808,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/alternate-timeline/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/alternate-timeline/" />
@@ -2823,7 +2823,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/kpg-extinction/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/kpg-extinction/" />
@@ -2838,7 +2838,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/trivia/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/trivia/" />
@@ -2853,7 +2853,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/" />
@@ -2868,7 +2868,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/" />
@@ -2883,7 +2883,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/t-rex/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/t-rex/" />
@@ -2898,7 +2898,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/triceratops/" />
@@ -2913,7 +2913,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/velociraptor/" />
@@ -2928,7 +2928,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/ankylosaurus/" />
@@ -2943,7 +2943,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/spinosaurus/" />
@@ -2958,7 +2958,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/brachiosaurus/" />
@@ -2973,7 +2973,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/stegosaurus/" />
@@ -2988,7 +2988,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/oviraptor/" />
@@ -3003,7 +3003,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/archaeopteryx/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/archaeopteryx/" />
@@ -3018,7 +3018,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/dinosaurs/pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/dinosaurs/pteranodon/" />
@@ -3033,7 +3033,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/cambrian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cambrian/" />
@@ -3048,7 +3048,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/permian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/permian/" />
@@ -3063,7 +3063,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/triassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/triassic/" />
@@ -3078,7 +3078,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/jurassic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/jurassic/" />
@@ -3093,7 +3093,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/cretaceous/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cretaceous/" />
@@ -3108,7 +3108,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/ja/codex/era/cenozoic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/era/cenozoic/" />
@@ -3122,566 +3122,26 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/era/cenozoic/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/codex/pack/s1-genesis-titans/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
+    <priority>0.84</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/pack/s1-genesis-titans/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/pack/s1-genesis-titans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/pack/s1-genesis-titans/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/zh-cn/codex/pack/s1-genesis-titans/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cambrian-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-omnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-omnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cambrian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cambrian-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/permian-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/permian-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/permian-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/permian-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/permian-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/triassic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/triassic-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/triassic-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/jurassic-piscivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-piscivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-fossorial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-omnivore-arboreal/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-omnivore-arboreal/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-piscivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-piscivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-piscivore-avian/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
-  </url>
-  <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-scavenger-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-scavenger-terrestrial/" />
+    <priority>0.84</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/pack/s1-genesis-titans/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/pack/s1-genesis-titans/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/pack/s1-genesis-titans/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
@@ -3690,7 +3150,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
@@ -3698,80 +3158,116 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-aquatic/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-aquatic/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/codex/cenozoic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-carnivore-avian/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-carnivore-avian/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cretaceous-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-terrestrial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
   </url>
   <url>
-    <loc>https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <loc>https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/cenozoic-herbivore-fossorial/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/cenozoic-herbivore-fossorial/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/jurassic-herbivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/" />
+  </url>
+  <url>
+    <loc>https://dino.umipedia.com/codex/permian-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+  </url>
+  <url>
+    <loc>https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/permian-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/permian-carnivore-terrestrial/" />
+  </url>
+  <url>
+    <loc>https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
+  </url>
+  <url>
+    <loc>https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://dino.umipedia.com/zh-cn/codex/triassic-carnivore-terrestrial/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/" />
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/" />
@@ -3780,7 +3276,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-spinosaurus/" />
@@ -3789,7 +3285,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-triceratops/" />
@@ -3798,7 +3294,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-ankylosaurus/" />
@@ -3807,7 +3303,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-velociraptor/" />
@@ -3816,7 +3312,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-stegosaurus/" />
@@ -3825,7 +3321,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/t-rex-vs-brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-brachiosaurus/" />
@@ -3834,7 +3330,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/spinosaurus-vs-triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/spinosaurus-vs-triceratops/" />
@@ -3843,7 +3339,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/spinosaurus-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/spinosaurus-vs-ankylosaurus/" />
@@ -3852,7 +3348,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/triceratops-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/triceratops-vs-ankylosaurus/" />
@@ -3861,7 +3357,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/velociraptor-vs-oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/velociraptor-vs-oviraptor/" />
@@ -3870,7 +3366,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/stegosaurus-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/stegosaurus-vs-ankylosaurus/" />
@@ -3879,7 +3375,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/versus/archaeopteryx-vs-pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/archaeopteryx-vs-pteranodon/" />
@@ -3888,7 +3384,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/" />
@@ -3897,7 +3393,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-spinosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-spinosaurus/" />
@@ -3906,7 +3402,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-triceratops/" />
@@ -3915,7 +3411,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-ankylosaurus/" />
@@ -3924,7 +3420,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-velociraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-velociraptor/" />
@@ -3933,7 +3429,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-stegosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-stegosaurus/" />
@@ -3942,7 +3438,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/t-rex-vs-brachiosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/t-rex-vs-brachiosaurus/" />
@@ -3951,7 +3447,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/spinosaurus-vs-triceratops/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/spinosaurus-vs-triceratops/" />
@@ -3960,7 +3456,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/spinosaurus-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/spinosaurus-vs-ankylosaurus/" />
@@ -3969,7 +3465,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/triceratops-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/triceratops-vs-ankylosaurus/" />
@@ -3978,7 +3474,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/velociraptor-vs-oviraptor/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/velociraptor-vs-oviraptor/" />
@@ -3987,7 +3483,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/stegosaurus-vs-ankylosaurus/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/stegosaurus-vs-ankylosaurus/" />
@@ -3996,7 +3492,7 @@
   </url>
   <url>
     <loc>https://dino.umipedia.com/zh-cn/versus/archaeopteryx-vs-pteranodon/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://dino.umipedia.com/versus/archaeopteryx-vs-pteranodon/" />

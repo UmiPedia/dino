@@ -7,14 +7,18 @@
 - [Geological Strata Home](https://dino.umipedia.com/): Descend through Cenozoic, Cretaceous, Jurassic, and Triassic geological layers with stat radar charts and paleobiology notes.
 - [Dinosaur Encyclopedia Hub](https://dino.umipedia.com/dinosaurs/): Browse all 10 prehistoric species profiles with adult-human 1.75m size scale diagrams, taxonomy, geologic formations, and myth-vs-fossil fact checks.
 - [Dinosaur VS Matchups (12 Classic Battles)](https://dino.umipedia.com/versus/): Science-grounded comparisons like T-Rex vs Spinosaurus and T-Rex vs Triceratops paired with a live interactive battle simulator.
-- [Evolution Mixer (Mystery Blind-Box Lab)](https://dino.umipedia.com/evolution-mixer/): Combine 6 eras × 5 diets × 5 locomotions (150 lineages) to synthesize prehistoric creatures, reveal real fossil counterparts, unseal 5-tier mystery specimens (Common Blue up to 0.5% Secret Monochrome Ernst Haeckel Copperplate Engravings), and export 1080×1440 collector PNG cards.
-- [Mystery Fossil Codex](https://dino.umipedia.com/codex/): Browse all 6 geological era collections, 150 public base field studies, and track your personal X/431 unlock progress across sealed high-tier variants.
+- [Evolution Mixer (Booster Pack TCG Lab)](https://dino.umipedia.com/evolution-mixer/): Rip blind 1-card or 5-card prehistoric booster packs (1 free pull per UTC day) or target specific Era × Diet × Locomotion niches across 1 launch series (49 unique progressive-rarity creatures from real fossil species to sci-fi and mythic secrets), vote on unexplored niches, and export 1080×1440 collector PNG cards.
+- [Series Fossil Codex & DNA Dust Forge](https://dino.umipedia.com/codex/): Browse 1 booster packs, 7 active ecological niches, 19 public Common previews, craft missing Common–Legendary cards with DNA Dust, and sync across devices with a login-free Recovery Code.
 - [Ecosystem Sandbox](https://dino.umipedia.com/ecosystem-sandbox/): Interactive coin-flip and Rock-Paper-Scissors prehistoric encounter simulator featuring T-Rex, Triceratops, Spinosaurus, Ankylosaurus, and Velociraptor.
 - [Dino-Chat](https://dino.umipedia.com/dino-chat/): Chat across 8 languages with 10 distinct prehistoric personalities grounded in real paleobiology.
 - [Survival Challenge](https://dino.umipedia.com/survival-challenge/): Tune Speed, Stealth, and Intelligence against 5 apex predators across 12 fantastical environments and hunt hidden 100% golden survival ratios.
 - [DinoVerse Alternate Timeline Archives](https://dino.umipedia.com/alternate-timeline/): 16 speculative historical eras and 18 illustrated lore cards imagining Earth if the K-Pg asteroid missed.
 - [K-Pg Asteroid Extinction Cornerstone](https://dino.umipedia.com/kpg-extinction/): Compare Before and After the 66 Mya Chicxulub impact winter and discover how feathered theropods evolved into 10,000+ modern bird species (includes classroom iframe embed snippet).
 - [24-Question Paleontology Trivia & FAQ](https://dino.umipedia.com/trivia/): 24 verified deep-time paleobiology Q&As across all 8 languages.
+
+## Active Booster Pack Series
+
+- [S1 · Genesis Titans](https://dino.umipedia.com/codex/pack/s1-genesis-titans/): 49 unique cards across 7 ecological niches — Iconic terrestrial titans ascending from fossil fact to mythic singularity
 
 ## Supported Languages (8 BCP-47 Editions)
 
@@ -55,26 +59,21 @@
 - [Stegosaurus vs Ankylosaurus: Tail Spikes vs. Tail Club](https://dino.umipedia.com/versus/stegosaurus-vs-ankylosaurus/): Ankylosaurus favored: Superior full-body armor resists tail spikes
 - [Archaeopteryx vs Pteranodon: Early Feathered Bird vs. Giant Pterosaur](https://dino.umipedia.com/versus/archaeopteryx-vs-pteranodon/): Individual duel: Pteranodon dominates · Evolution: Feathered birds won history
 
-## S-Flagship 5-Tier TCG Specimen Cards
+## Active Ecological Niche Lineages
 
-- [Cambrian Aquatic Carnivore · Apex Radiodont Line](https://dino.umipedia.com/codex/cambrian-carnivore-aquatic/): Anomalocaris & Aegirocassis (Cambrian Radiodonts) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cambrian Aerial Carnivore · Wave-Skimming Pioneer](https://dino.umipedia.com/codex/cambrian-carnivore-avian/): Speculative Flying-Fish-Like Gliding Radiodont (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Permian Terrestrial Carnivore · Synapsid Apex Sovereign](https://dino.umipedia.com/codex/permian-carnivore-terrestrial/): Dimetrodon & Inostrancevia (Permian Apex Synapsids) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Triassic Terrestrial Carnivore · Upright Bipedal Dawn](https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/): Coelophysis & Postosuchus (Triassic Archosaurs) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Terrestrial Carnivore · Morrison Apex Lion](https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/): Allosaurus & Ceratosaurus (Jurassic Apex Theropods) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Aquatic Carnivore · Four-Flipper Sea Monarch](https://dino.umipedia.com/codex/jurassic-carnivore-aquatic/): Liopleurodon & Pliosaurus (Jurassic Pelagic Apex) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Aerial Carnivore · Feathered Flight Revolution](https://dino.umipedia.com/codex/jurassic-carnivore-avian/): Archaeopteryx & Yi qi (Jurassic Feathered Paravians) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Jurassic Terrestrial Herbivore · Titan & Thagomizer](https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/): Stegosaurus & Brachiosaurus (Jurassic Mega-Herbivores) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Terrestrial Carnivore · Bone-Crushing Sovereign](https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/): Tyrannosaurus rex & Deinonychus (Cretaceous Apex Theropods) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Aerial Carnivore · Giraffe-Tall Sky Titan](https://dino.umipedia.com/codex/cretaceous-carnivore-avian/): Quetzalcoatlus & Microraptor (Cretaceous Sky Sovereigns) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cretaceous Aquatic Piscivore · Paddle-Tailed River Titan](https://dino.umipedia.com/codex/cretaceous-piscivore-aquatic/): Spinosaurus aegyptiacus & Halszkaraptor (Cretaceous River Giants) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
-- [Cenozoic Terrestrial Carnivore · Saber-Tooth & Terror Bird](https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/): Smilodon & Kelenken Terror Bird (Cenozoic Apex Predators) (base field study + 4 sealed mystery rarity tiers incl. 0.5% Ernst Haeckel engraving)
+- [Cenozoic Terrestrial Carnivore · Ice Age Apex Predator Line](https://dino.umipedia.com/codex/cenozoic-carnivore-terrestrial/): Dire Wolf, Cave Lion, Smilodon & Titanis (6 collectible species cards across s1-genesis-titans)
+- [Cretaceous Terrestrial Carnivore · Apex Tyrannosaur & Raptor Line](https://dino.umipedia.com/codex/cretaceous-carnivore-terrestrial/): Carnotaurus, Utahraptor, T-Rex & Yutyrannus (8 collectible species cards across s1-genesis-titans)
+- [Cretaceous Terrestrial Herbivore · Horned & Armored Titan Line](https://dino.umipedia.com/codex/cretaceous-herbivore-terrestrial/): Parasaurolophus, Edmontosaurus, Triceratops & Ankylosaurus (8 collectible species cards across s1-genesis-titans)
+- [Jurassic Terrestrial Carnivore · Morrison Apex Predator Line](https://dino.umipedia.com/codex/jurassic-carnivore-terrestrial/): Ceratosaurus, Dilophosaurus, Allosaurus & Torvosaurus (7 collectible species cards across s1-genesis-titans)
+- [Jurassic Terrestrial Herbivore · Sauropod & Stegosaur Line](https://dino.umipedia.com/codex/jurassic-herbivore-terrestrial/): Camarasaurus, Diplodocus, Brachiosaurus & Stegosaurus (7 collectible species cards across s1-genesis-titans)
+- [Permian Terrestrial Carnivore · Proto-Mammal Apex Line](https://dino.umipedia.com/codex/permian-carnivore-terrestrial/): Gorgonops, Lycaenops, Dimetrodon & Inostrancevia (6 collectible species cards across s1-genesis-titans)
+- [Triassic Terrestrial Carnivore · Dawn of Dinosaurs Line](https://dino.umipedia.com/codex/triassic-carnivore-terrestrial/): Coelophysis, Herrerasaurus, Postosuchus & Fasolasuchus (7 collectible species cards across s1-genesis-titans)
 
 ## Sitemaps & Contact
 
 - Sitemap Index: https://dino.umipedia.com/sitemap.xml
-- Pages Sitemap (306 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
-- Image Sitemap (150 public base field studies across multilingual Codex pages): https://dino.umipedia.com/sitemap-images.xml
+- Pages Sitemap (250 localized URLs): https://dino.umipedia.com/sitemap-pages.xml
+- Image Sitemap (19 public Common species previews across multilingual Codex pages): https://dino.umipedia.com/sitemap-images.xml
 - Parent Hub: https://www.umipedia.com/
 - Worlds Directory: https://www.umipedia.com/worlds/
 - About UmiPedia: https://www.umipedia.com/about/
